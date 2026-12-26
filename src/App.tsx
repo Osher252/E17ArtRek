@@ -83,7 +83,10 @@ function Play() {
   return (
     <div className="phone mx-auto max-w-[820px]">
       <PhoneFlow />
-      {DEMO && identity && <div className="grid shrink-0 grid-cols-2 bg-ink text-card"><button className="min-h-[48px] underline" onClick={toSix}>{d.jump}</button><button className="min-h-[48px] underline" onClick={resetDemo}>{d.reset}</button></div>}
+      {DEMO && <div className="shrink-0 bg-ink text-center text-card">
+        <p className="px-2 py-1 text-base">{d.phoneNote}</p>
+        {identity && <div className="grid grid-cols-2"><button className="min-h-[48px] underline" onClick={toSix}>{d.jump}</button><button className="min-h-[48px] underline" onClick={resetDemo}>{d.reset}</button></div>}
+      </div>}
     </div>
   );
 }
