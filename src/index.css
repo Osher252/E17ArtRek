@@ -1,0 +1,62 @@
+@import "tailwindcss";
+@theme {
+  --color-paper: #f5ecd4; --color-card: #fffaec; --color-ink: #1b2733; --color-faded: #574b38; --color-sepia: #b39a6b;
+  --color-rule: #d9c89e; --color-solved: #007a52; --color-glow: #14e39a; --color-night: #07090c;
+  --font-sans: "Rockwell", "Roboto Slab", "Noto Serif", Georgia, serif;
+  --font-type: "American Typewriter", "Courier New", "Courier Prime", monospace;
+}
+@layer base {
+  html { -webkit-text-size-adjust: 100%; }
+  body { @apply bg-paper text-ink font-sans; font-size: 18px; line-height: 1.4; margin: 0; overscroll-behavior: none; }
+  button, a { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+  button { cursor: pointer; }
+  button:disabled { cursor: default; }
+  :focus-visible { outline: 4px solid var(--color-solved); outline-offset: 2px; }
+}
+@layer components {
+  .phone { @apply relative flex flex-col overflow-hidden bg-paper; height: 100dvh; }
+  .framed { width: 390px; height: min(844px, calc(100dvh - 32px)); border-radius: 44px; border: 10px solid var(--color-ink); box-shadow: 0 18px 50px #0004; }
+  .notebook { background-image: repeating-linear-gradient(transparent 0 31px, #d9c89e66 31px 32px); }
+  .btn, .btn-main, .btn-line { @apply flex w-full items-center justify-center gap-3 rounded-xl px-5 text-center text-xl font-bold; min-height: 64px; }
+  .btn-main { @apply bg-ink text-card; box-shadow: 0 4px 0 #0006; }
+  .btn-main:active { transform: translateY(3px); box-shadow: 0 1px 0 #0006; }
+  .btn-main:disabled { @apply bg-faded; opacity: .75; box-shadow: none; }
+  .btn-line { @apply border-3 border-ink bg-card text-ink; }
+  .btn-line:disabled { @apply border-rule text-faded; text-decoration: line-through; }
+  .card { @apply rounded-xl border-2 border-ink bg-card p-4; }
+  .stamp { @apply inline-block rounded-md border-4 border-solved px-3 py-1 font-type text-xl font-bold uppercase text-solved; letter-spacing: .06em; transform: rotate(-8deg); }
+  .field { @apply w-full rounded-lg border-2 border-ink bg-card p-3 text-lg; }
+  .wide-btn, .wide-main { @apply rounded-lg border-2 border-ink bg-card px-4 py-2 font-bold; min-height: 44px; }
+  .wide-btn:disabled, .wide-main:disabled { opacity: .45; }
+  .wide-main { @apply bg-ink text-card; }
+}
+/* The stamp: a pause, a heavy landing, then the ink spreads a little. */
+.stamp-land { animation: land .26s cubic-bezier(.5,0,.9,.5) .55s both, bleed .9s ease-out .81s both; }
+.stamp-shake { animation: shake .22s ease-out .81s; }
+@keyframes land { from { transform: rotate(-20deg) scale(3.2); opacity: 0; } 40% { opacity: .9; } to { transform: rotate(-8deg) scale(1); opacity: 1; } }
+@keyframes bleed { from { filter: blur(0); text-shadow: none; box-shadow: none; } 30% { filter: blur(.7px); } to { filter: blur(.25px); text-shadow: 0 0 2px #007a5299; box-shadow: 0 0 5px #007a5266, inset 0 0 4px #007a5244; } }
+@keyframes shake { 0% { transform: translateY(0); } 30% { transform: translateY(5px) rotate(.4deg); } 100% { transform: none; } }
+.appear { animation: appear .35s ease-out both; }
+@keyframes appear { from { opacity: 0; } to { opacity: 1; } }
+.pulse { animation: pulse var(--beat, 8s) ease-in-out infinite; }
+@keyframes pulse { 0%, 100% { opacity: .12; transform: scale(.85); } 50% { opacity: .95; transform: scale(1.05); } }
+@media (prefers-reduced-motion: reduce) {
+  .stamp-land { animation: appear .5s ease-out .55s both; }
+  .stamp-shake { animation: none; }
+  .pulse { animation-name: fade; }
+  @keyframes fade { 0%, 100% { opacity: .15; } 50% { opacity: .95; } }
+  .btn-main:active { transform: none; }
+}
+/* Map */
+.leaflet-container.leaflet-container { background: #e9dcb8 repeating-linear-gradient(45deg, #0000 0 22px, #d9c89e55 22px 23px); font: inherit; }
+.leaflet-container .leaflet-control-attribution { font-size: 12px; background: #fffaecdd; color: var(--color-ink); }
+.leaflet-tile-pane { filter: sepia(.35); }
+.fog-pane { z-index: 450; pointer-events: none; }
+.leaflet-marker-icon.pin { display: grid; place-items: center; border-radius: 50%; border: 3px solid var(--color-ink); background: var(--color-card); color: var(--color-ink); font-weight: 700; font-size: 24px; }
+.leaflet-marker-icon.pin-solved { background: var(--color-solved); color: #fff; }
+.leaflet-marker-icon.me { border-radius: 50%; background: var(--color-ink); border: 4px solid #fff; box-shadow: 0 0 0 3px var(--color-ink); }
+@media print {
+  body { background: #fff; }
+  .no-print { display: none !important; }
+  .stamp { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

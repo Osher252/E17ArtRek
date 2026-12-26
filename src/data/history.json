@@ -1,0 +1,1503 @@
+[
+ {
+  "title": "The Case of the Churchyard",
+  "order": 1,
+  "spots": [
+   {
+    "name": "St Mary's Church tower",
+    "lat": 51.5851,
+    "lng": -0.0118,
+    "co": "H",
+    "fact": "In 1535 a rich merchant, Sir George Monoux, knocked down the top 40 feet of this tower and rebuilt it in brick.",
+    "lookFor": "The small turret on one corner of the tower",
+    "note": "The church is rendered, so do not ask children to spot brick",
+    "sources": [
+     {
+      "key": "WP-StMary",
+      "url": "https://en.wikipedia.org/wiki/St_Mary%27s_Church,_Walthamstow"
+     },
+     {
+      "key": "CA-V",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2021-10/CA%20APPRAISAL%20MANAGEMENT%20PLAN%20-%20WALTHAMSTOW%20VILLAGE.pdf"
+     }
+    ]
+   },
+   {
+    "name": "Monoux Almshouses",
+    "lat": 51.5855,
+    "lng": -0.0117,
+    "co": "H",
+    "fact": "Built in 1527 for 13 poor people and a schoolmaster. A wartime bomb destroyed the west half, which was rebuilt in 1955.",
+    "lookFor": "The newer west end, with a carved tablet above its entrance",
+    "note": "People live here. Bomb year is 1940 or 1941 depending on source, so it is left out",
+    "sources": [
+     {
+      "key": "BHO-edu",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp304-317"
+     },
+     {
+      "key": "Echo-alms",
+      "url": "https://walthamforestecho.co.uk/2021/12/12/londons-first-social-housing/"
+     }
+    ]
+   },
+   {
+    "name": "Vinegar Alley",
+    "lat": 51.5853,
+    "lng": -0.0117,
+    "co": "M",
+    "fact": "Legend says this old path got its name because people used vinegar to fight germs near a plague burial pit.",
+    "lookFor": "The \"Vinegar Alley\" street sign",
+    "note": "Legend only, with no record behind it. Keep the word \"legend\"",
+    "sources": [
+     {
+      "key": "CA-V",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2021-10/CA%20APPRAISAL%20MANAGEMENT%20PLAN%20-%20WALTHAMSTOW%20VILLAGE.pdf"
+     },
+     {
+      "key": "Streetnames",
+      "url": "https://thestreetnames.com/2021/10/06/from-beak-street-to-vinegar-alley-londons-pesthouses-and-plague-pits/"
+     }
+    ]
+   },
+   {
+    "name": "Solly family tomb",
+    "lat": 51.5849,
+    "lng": -0.0122,
+    "co": "M",
+    "fact": "This grand stone tomb belongs to Isaac Solly, a merchant who died in 1802. It is protected by law.",
+    "lookFor": "Carved lion's feet on the tomb",
+    "note": "Inside the churchyard on a public path; confirm it can be seen from the path",
+    "sources": [
+     {
+      "key": "BLB-Solly",
+      "url": "https://britishlistedbuildings.co.uk/101065609-st-marys-churchyard-solly-family-tomb-about-20-yards-to-south-west-of-tower-hoe-street-ward"
+     }
+    ]
+   },
+   {
+    "name": "Victorian pillar box",
+    "lat": 51.5846,
+    "lng": -0.0117,
+    "co": "H",
+    "fact": "This Victorian post box is about 160 years old. It first stood in another street and has been sealed shut since vandals damaged it.",
+    "lookFor": "Count the sides of the box",
+    "note": "Sources disagree on six or eight sides, so count on site before setting the answer",
+    "sources": [
+     {
+      "key": "HE-1065613",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065613"
+     },
+     {
+      "key": "CA-V",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2021-10/CA%20APPRAISAL%20MANAGEMENT%20PLAN%20-%20WALTHAMSTOW%20VILLAGE.pdf"
+     }
+    ]
+   },
+   {
+    "name": "Squires Almshouses",
+    "lat": 51.5845,
+    "lng": -0.0125,
+    "co": "H",
+    "fact": "Mary Squires built these six tiny homes in 1795 for six widows. Each got her own bedstead, stove and water tub.",
+    "lookFor": "The oval tablet dated 1795; find the words \"and no other\"",
+    "note": "People live here",
+    "sources": [
+     {
+      "key": "HE-1065608",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065608"
+     },
+     {
+      "key": "BHO-edu",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp304-317"
+     }
+    ]
+   },
+   {
+    "name": "St Mary's Infants' School",
+    "lat": 51.5846,
+    "lng": -0.0127,
+    "co": "M",
+    "fact": "In 1830 three young people from the far tip of South America went to school here. They later sailed home on the ship that carried Charles Darwin.",
+    "lookFor": "The central porch and tall round-topped windows",
+    "note": "They were taken from their home by the ship's captain; tell it with care",
+    "sources": [
+     {
+      "key": "CA-V",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2021-10/CA%20APPRAISAL%20MANAGEMENT%20PLAN%20-%20WALTHAMSTOW%20VILLAGE.pdf"
+     },
+     {
+      "key": "Darwin-Proj",
+      "url": "https://darwinproject.ac.uk/orundellico-jemmy-button"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Case of the Workhouse Door",
+  "order": 2,
+  "spots": [
+   {
+    "name": "The Ancient House",
+    "lat": 51.5844,
+    "lng": -0.0116,
+    "co": "H",
+    "fact": "This timber-framed house is about 600 years old. It once had a great hall open to the roof, with a fire in the middle of the floor.",
+    "lookFor": "The dark timber frame; a plaque on the side wall",
+    "note": "Private homes. Plaque wording unverified",
+    "sources": [
+     {
+      "key": "CA-V",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2021-10/CA%20APPRAISAL%20MANAGEMENT%20PLAN%20-%20WALTHAMSTOW%20VILLAGE.pdf"
+     },
+     {
+      "key": "BHO-intro",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp240-250"
+     }
+    ]
+   },
+   {
+    "name": "The Nag's Head",
+    "lat": 51.5841,
+    "lng": -0.0111,
+    "co": "H",
+    "fact": "Built in 1859 by Francis Wragg, who ran stagecoaches to London. An older Nag's Head stood beside the Ancient House.",
+    "lookFor": "The two old coach houses next to the pub",
+    "note": "",
+    "sources": [
+     {
+      "key": "CA-V",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2021-10/CA%20APPRAISAL%20MANAGEMENT%20PLAN%20-%20WALTHAMSTOW%20VILLAGE.pdf"
+     },
+     {
+      "key": "BHO-intro",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp240-250"
+     }
+    ]
+   },
+   {
+    "name": "Vestry House",
+    "lat": 51.5841,
+    "lng": -0.0129,
+    "co": "H",
+    "fact": "Built in 1730 as a workhouse for the poor. Later it was a police station with a cell, and it became a museum in 1931.",
+    "lookFor": "The stone over the door: \"if any would not work neither should he eat\"",
+    "note": "Museum closed for refurbishment, reported as not before spring 2027; the door may be behind hoardings",
+    "sources": [
+     {
+      "key": "BHO-gov",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp275-285"
+     },
+     {
+      "key": "WP-Vestry",
+      "url": "https://en.wikipedia.org/wiki/Vestry_House_Museum"
+     }
+    ]
+   },
+   {
+    "name": "The giant column top",
+    "lat": 51.5841,
+    "lng": -0.0128,
+    "co": "M",
+    "fact": "This five-ton carved stone was the top of a giant column on London's main Post Office, pulled down around 1912.",
+    "lookFor": "The scroll-shaped carving; nearby, a plaque about the old village lock-up, \"the Cage\"",
+    "note": "Same closure caution as Vestry House",
+    "sources": [
+     {
+      "key": "LR-Watch",
+      "url": "https://londonremembers.com/memorials/old-watch-house-e17"
+     },
+     {
+      "key": "CA-V",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2021-10/CA%20APPRAISAL%20MANAGEMENT%20PLAN%20-%20WALTHAMSTOW%20VILLAGE.pdf"
+     }
+    ]
+   },
+   {
+    "name": "First National School",
+    "lat": 51.5841,
+    "lng": -0.0123,
+    "co": "H",
+    "fact": "Built in 1819 as a school for 100 boys and 100 girls. The teachers lived in houses joined on at each side.",
+    "lookFor": "A stone dated 1819 high up in the centre",
+    "note": "Now a Spiritualist church",
+    "sources": [
+     {
+      "key": "BHO-edu",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp304-317"
+     },
+     {
+      "key": "CA-V",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2021-10/CA%20APPRAISAL%20MANAGEMENT%20PLAN%20-%20WALTHAMSTOW%20VILLAGE.pdf"
+     }
+    ]
+   },
+   {
+    "name": "Old Fire Engine House",
+    "lat": 51.5841,
+    "lng": -0.0122,
+    "co": "L",
+    "fact": "This shed once held Walthamstow's fire engine. People pulled it by hand until 1863, when it was changed so a horse could pull it.",
+    "lookFor": "The doors of a building like a small garage",
+    "note": "The shed is identified by the council document only; confirm on site",
+    "sources": [
+     {
+      "key": "CA-V",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2021-10/CA%20APPRAISAL%20MANAGEMENT%20PLAN%20-%20WALTHAMSTOW%20VILLAGE.pdf"
+     },
+     {
+      "key": "BHO-gov",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp275-285"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Case of Orford Road",
+  "order": 3,
+  "spots": [
+   {
+    "name": "Old Town Hall",
+    "lat": 51.583,
+    "lng": -0.0117,
+    "co": "H",
+    "fact": "Walthamstow was run from this building until the early 1940s. Then it became the front door of a hospital.",
+    "lookFor": "The entrance porch with columns",
+    "note": "",
+    "sources": [
+     {
+      "key": "WP-OldTH",
+      "url": "https://en.wikipedia.org/wiki/Old_Town_Hall,_Walthamstow"
+     },
+     {
+      "key": "BHO-gov",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp275-285"
+     }
+    ]
+   },
+   {
+    "name": "Second National School",
+    "lat": 51.5829,
+    "lng": -0.0124,
+    "co": "H",
+    "fact": "Opened in 1866 as a boys' school. From 1949 to 1977 it was a hospital laboratory.",
+    "lookFor": "The huge round window; red and blue patterned brickwork",
+    "note": "",
+    "sources": [
+     {
+      "key": "CA-O",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2021-10/CA%20APPRAISAL%20MANAGEMENT%20PLAN%20-%20ORFORD%20ROAD.pdf"
+     },
+     {
+      "key": "BHO-edu",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp304-317"
+     }
+    ]
+   },
+   {
+    "name": "Old sorting office",
+    "lat": 51.583,
+    "lng": -0.0131,
+    "co": "H",
+    "fact": "Built in 1903, this is where Walthamstow's letters were sorted. Mail vans could drive right inside.",
+    "lookFor": "The royal coat of arms on the front",
+    "note": "Council sources only",
+    "sources": [
+     {
+      "key": "CA-O",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2021-10/CA%20APPRAISAL%20MANAGEMENT%20PLAN%20-%20ORFORD%20ROAD.pdf"
+     }
+    ]
+   },
+   {
+    "name": "Frank Ison's shop",
+    "lat": 51.5825,
+    "lng": -0.0125,
+    "co": "H",
+    "fact": "Frank Ison built this corner shop in 1902 to sell hardware. It had a stable for a horse at the back.",
+    "lookFor": "The glass-and-gold sign with the name \"Frank Ison\"",
+    "note": "Confirm the sign survives",
+    "sources": [
+     {
+      "key": "CA-O",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2021-10/CA%20APPRAISAL%20MANAGEMENT%20PLAN%20-%20ORFORD%20ROAD.pdf"
+     }
+    ]
+   },
+   {
+    "name": "Orford House",
+    "lat": 51.582,
+    "lng": -0.0139,
+    "co": "H",
+    "fact": "Built around 1802, this is the oldest building on Orford Road. It once stood alone on the edge of a common where animals grazed.",
+    "lookFor": "Twin triangular gables and a porch with columns",
+    "note": "A social club; view from the pavement",
+    "sources": [
+     {
+      "key": "CA-O",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2021-10/CA%20APPRAISAL%20MANAGEMENT%20PLAN%20-%20ORFORD%20ROAD.pdf"
+     },
+     {
+      "key": "HE-1065597",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065597"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Case of the Bright Lights",
+  "order": 4,
+  "spots": [
+   {
+    "name": "Soho Theatre Walthamstow",
+    "lat": 51.5861,
+    "lng": -0.0199,
+    "co": "H",
+    "fact": "The Beatles played here on 24 May 1963. Films were first shown on this spot in 1896, and the big cinema opened in 1930.",
+    "lookFor": "Site visit",
+    "note": "",
+    "sources": [
+     {
+      "key": "WP-Granada",
+      "url": "https://en.wikipedia.org/wiki/Walthamstow_Granada"
+     },
+     {
+      "key": "CT-9397",
+      "url": "https://cinematreasures.org/theaters/9397"
+     }
+    ]
+   },
+   {
+    "name": "The goldfish plaque",
+    "lat": 51.586,
+    "lng": -0.0199,
+    "co": "M",
+    "fact": "A plaque here remembers Herbert Walton, a milkman for thirty years who showed his goldfish at local shows.",
+    "lookFor": "A plaque with a fish symbol",
+    "note": "Unofficial art plaque; last recorded 2016. Very close to the theatre, so may be merged with it",
+    "sources": [
+     {
+      "key": "LR-Walton",
+      "url": "https://www.londonremembers.com/memorials/herbert-llewelyn-walton"
+     }
+    ]
+   },
+   {
+    "name": "Central Parade clock tower",
+    "lat": 51.5854,
+    "lng": -0.0193,
+    "co": "H",
+    "fact": "A flying bomb landed here in August 1944. This colourful building with its clock tower was built on the bomb site in the 1950s.",
+    "lookFor": "The wavy yellow canopy; the clock faces; the coat of arms in mosaic",
+    "note": "A memorial plaque records deaths; keep the telling gentle",
+    "sources": [
+     {
+      "key": "WP-CentralP",
+      "url": "https://en.wikipedia.org/wiki/Central_Parade,_Walthamstow"
+     },
+     {
+      "key": "LR-V1",
+      "url": "https://londonremembers.com/memorials/v1-flying-bomb-walthamstow"
+     }
+    ]
+   },
+   {
+    "name": "Walthamstow Central station",
+    "lat": 51.583,
+    "lng": -0.0198,
+    "co": "H",
+    "fact": "When it opened in 1870 this was called Hoe Street station. It became Walthamstow Central in 1968, the year the Victoria line arrived.",
+    "lookFor": "Mosaic station signs made by local families in 2020",
+    "note": "Whether the mosaics are outside the ticket gates needs a visit",
+    "sources": [
+     {
+      "key": "WP-Central",
+      "url": "https://en.wikipedia.org/wiki/Walthamstow_Central_station"
+     },
+     {
+      "key": "Echo-roundel",
+      "url": "https://walthamforestecho.co.uk/2020/12/28/in-the-roundel/"
+     }
+    ]
+   },
+   {
+    "name": "The duelling men mural",
+    "lat": 51.5822,
+    "lng": -0.0218,
+    "co": "M",
+    "fact": "Artist Conor Harrington painted this giant picture of two men fighting in old-fashioned costume in 2015, in about three days.",
+    "lookFor": "The two fighting men",
+    "note": "Last reported 2021; redevelopment planned nearby",
+    "sources": [
+     {
+      "key": "Hooked-CH",
+      "url": "https://www.hookedblog.co.uk/2015/05/conor-harringtons-walthamstow-mural-for.html"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Case of the Horseless Carriage",
+  "order": 5,
+  "spots": [
+   {
+    "name": "Bremer's workshop",
+    "lat": 51.58,
+    "lng": -0.0216,
+    "co": "H",
+    "fact": "Between 1892 and 1894 Frederick Bremer and Tom Bates built a petrol car in a garden workshop here.",
+    "lookFor": "The heritage plaque on the house",
+    "note": "A private house; stay on the pavement. Say \"one of Britain's first\", not \"the first\". The car is on loan to Beaulieu since 2024; return unconfirmed",
+    "sources": [
+     {
+      "key": "LR-Bremer",
+      "url": "https://londonremembers.com/memorials/frederick-bremer"
+     },
+     {
+      "key": "BHO-econ",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp263-275"
+     }
+    ]
+   },
+   {
+    "name": "The skating-rink film studio",
+    "lat": 51.5805,
+    "lng": -0.0193,
+    "co": "L",
+    "fact": "In 1913 a roller-skating rink on Hoe Street became a film studio, when all films were silent.",
+    "lookFor": "Site visit",
+    "note": "Exact site uncertain; no plaque confirmed",
+    "sources": [
+     {
+      "key": "BHO-econ",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp263-275"
+     }
+    ]
+   },
+   {
+    "name": "The hidden cinema",
+    "lat": 51.58,
+    "lng": -0.019,
+    "co": "L",
+    "fact": "A cinema opened here in 1911. You walked in through an ordinary terraced house, and the cinema was hidden behind.",
+    "lookFor": "Site visit",
+    "note": "Single source",
+    "sources": [
+     {
+      "key": "CT-22770",
+      "url": "https://cinematreasures.org/theaters/22770"
+     }
+    ]
+   },
+   {
+    "name": "Chestnuts House",
+    "lat": 51.5781,
+    "lng": -0.018,
+    "co": "M",
+    "fact": "This grand house was built in 1745 to 1747, when Walthamstow was still countryside. The dates are on its lead drainpipes.",
+    "lookFor": "The pair of gate pillars at the front",
+    "note": "On the at-risk register; may be behind hoardings",
+    "sources": [
+     {
+      "key": "HE-1191062",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1191062"
+     },
+     {
+      "key": "BHO-intro",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp240-250"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Case of the Long Market",
+  "order": 6,
+  "spots": [
+   {
+    "name": "Walthamstow Library",
+    "lat": 51.5843,
+    "lng": -0.0213,
+    "co": "M",
+    "fact": "This library opened in 1909 with help from Andrew Carnegie, who paid towards more than 2,800 libraries around the world.",
+    "lookFor": "The small tower on the roof; a bust of Carnegie on the front",
+    "note": "The bust is reported by one source only",
+    "sources": [
+     {
+      "key": "Wrenn-Lib",
+      "url": "https://www.thewrennreport.co.uk/building/E60000220-b7da7463-cd82-4b0c-a0b4-5cb178a5aeb2/walthamstow-central-library"
+     },
+     {
+      "key": "BHO-gov",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp275-285"
+     }
+    ]
+   },
+   {
+    "name": "Lime Tree Walk",
+    "lat": 51.5837,
+    "lng": -0.0222,
+    "co": "M",
+    "fact": "Lime trees have lined this path since Victorian times. Since December 2025 an artwork lights it up after dark.",
+    "lookFor": "The avenue of lime trees",
+    "note": "Do not ask for a count. The light artwork shows only after dark",
+    "sources": [
+     {
+      "key": "WF-Limes",
+      "url": "https://www.walthamforest.gov.uk/news/read-between-limes-artwork-lights-walthamstow"
+     }
+    ]
+   },
+   {
+    "name": "Walthamstow Market",
+    "lat": 51.583,
+    "lng": -0.027,
+    "co": "H",
+    "fact": "Stalls first appeared here in the 1880s, when this road was called Marsh Street. The market stretches about one kilometre.",
+    "lookFor": "Site visit",
+    "note": "\"Longest in Europe\" is disputed; say \"often said to be\" if used at all",
+    "sources": [
+     {
+      "key": "BHO-econ",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp263-275"
+     },
+     {
+      "key": "Echo-market",
+      "url": "https://walthamforestecho.co.uk/2021/09/15/how-long-exactly-is-walthamstow-market/"
+     }
+    ]
+   },
+   {
+    "name": "Palace Parade",
+    "lat": 51.5836,
+    "lng": -0.0247,
+    "co": "L",
+    "fact": "The Palace Theatre opened here in 1903 with about 1,600 seats. It was knocked down in 1960, and these shops took its name.",
+    "lookFor": "A \"Palace Parade\" sign",
+    "note": "",
+    "sources": [
+     {
+      "key": "CT-32677",
+      "url": "https://www.cinematreasures.org/theaters/32677"
+     }
+    ]
+   },
+   {
+    "name": "The Chequers",
+    "lat": 51.583,
+    "lng": -0.0265,
+    "co": "L",
+    "fact": "An inn called the Chequers has stood here since the 1700s. The people in charge of the toll road once held their meetings inside.",
+    "lookFor": "The pub sign",
+    "note": "The inn has been rebuilt; do not give a date for the building",
+    "sources": [
+     {
+      "key": "BHO-intro",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp240-250"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Case of the Griffin",
+  "order": 7,
+  "spots": [
+   {
+    "name": "Madge Gill mural",
+    "lat": 51.5827,
+    "lng": -0.0285,
+    "co": "L",
+    "fact": "This black-and-white mural from 2018 copies the style of Walthamstow artist Madge Gill: faces among checkerboards and staircases.",
+    "lookFor": "A checkerboard pattern and women's faces",
+    "note": "Confirm it survives",
+    "sources": [
+     {
+      "key": "LR-GillM",
+      "url": "https://londonremembers.com/memorials/madge-gill-mural"
+     }
+    ]
+   },
+   {
+    "name": "Madge Gill's birthplace",
+    "lat": 51.5824,
+    "lng": -0.0303,
+    "co": "L",
+    "fact": "Artist Madge Gill was born here in 1882. She taught herself to draw.",
+    "lookFor": "The plaque with the dates 1882 to 1890",
+    "note": "",
+    "sources": [
+     {
+      "key": "LR-GillP",
+      "url": "https://londonremembers.com/memorials/madge-gill-plaque"
+     }
+    ]
+   },
+   {
+    "name": "Manze's pie and mash shop",
+    "lat": 51.5822,
+    "lng": -0.03,
+    "co": "M",
+    "fact": "Luigi Manze rebuilt this pie and mash shop in 1929. His family came from Italy in 1878 and ran fourteen pie shops across London.",
+    "lookFor": "Gold lettering on the shopfront; a heritage plaque",
+    "note": "Reported closed in 2022; tell it as history",
+    "sources": [
+     {
+      "key": "Gov-Manze",
+      "url": "https://www.gov.uk/government/news/pie-and-mash-shop-goes-down-in-history"
+     },
+     {
+      "key": "LR-Manze",
+      "url": "https://londonremembers.com/memorials/manze-s-pie-and-mash-shop-e17"
+     }
+    ]
+   },
+   {
+    "name": "The Walthamstow Griffin",
+    "lat": 51.582,
+    "lng": -0.0322,
+    "co": "H",
+    "fact": "This griffin was made in 2022 from waste plastic given by market traders. Griffins were said to guard treasure, so this one guards the market.",
+    "lookFor": "The griffin high on the wall; older griffins above nearby shops",
+    "note": "Still in place December 2025",
+    "sources": [
+     {
+      "key": "Echo-griffin",
+      "url": "https://walthamforestecho.co.uk/2022/11/29/walthamstow-market-guardian-unveiled-this-weekend/"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Case of the Inland Lighthouse",
+  "order": 8,
+  "spots": [
+   {
+    "name": "St James Street station",
+    "lat": 51.5809,
+    "lng": -0.0329,
+    "co": "H",
+    "fact": "Trains have stopped here since 1870. Builder Thomas Warner, later Walthamstow's first mayor, put a letter W on buildings nearby.",
+    "lookFor": "A letter W above the shops; the painted railway bridge sign",
+    "note": "Which shops carry the W is not stated in sources",
+    "sources": [
+     {
+      "key": "WP-StJames",
+      "url": "https://en.wikipedia.org/wiki/St_James_Street_railway_station"
+     },
+     {
+      "key": "WFOH",
+      "url": "https://wforalhistory.org.uk/project/memories-of-shops-and-shopping-around-st-james-street/"
+     }
+    ]
+   },
+   {
+    "name": "Banksy's pelicans",
+    "lat": 51.5843,
+    "lng": -0.0344,
+    "co": "H",
+    "fact": "In August 2024 Banksy secretly painted two pelicans above this chip shop. One is pinching a fish from the shop sign.",
+    "lookFor": "Two pelicans; the fish on the sign",
+    "note": "Last reported in place February 2025",
+    "sources": [
+     {
+      "key": "Echo-Banksy",
+      "url": "https://walthamforestecho.co.uk/2024/08/09/banksy-graffiti-appears-on-walthamstow-fish-and-chip-shop/"
+     }
+    ]
+   },
+   {
+    "name": "Lighthouse Methodist Church",
+    "lat": 51.576,
+    "lng": -0.0302,
+    "co": "H",
+    "fact": "This church has a lighthouse on its corner because Captain King, from a steamship company, gave the land and helped pay for it. It opened in 1893.",
+    "lookFor": "The round turret with a lantern on top",
+    "note": "",
+    "sources": [
+     {
+      "key": "Echo-light",
+      "url": "https://walthamforestecho.co.uk/why-is-there-a-lighthouse-in-markhouse-road"
+     },
+     {
+      "key": "WP-Light",
+      "url": "https://en.wikipedia.org/wiki/Lighthouse_Methodist_Church"
+     }
+    ]
+   },
+   {
+    "name": "Walthamstow Pumphouse",
+    "lat": 51.5767,
+    "lng": -0.0345,
+    "co": "H",
+    "fact": "This station was built to pump away Walthamstow's sewage. Its two steam engines share one flywheel and can still run.",
+    "lookFor": "The yellow-brick pumphouse",
+    "note": "Build date disputed, so left out",
+    "sources": [
+     {
+      "key": "Pumphouse",
+      "url": "https://walthamstowpumphouse.org.uk/explore/pumphouse"
+     }
+    ]
+   },
+   {
+    "name": "The lost manor of Low Hall",
+    "lat": 51.575,
+    "lng": -0.035,
+    "co": "L",
+    "fact": "A manor house with a moat stood near here from at least 1397. A flying bomb destroyed the old house in 1944.",
+    "lookFor": "Site visit",
+    "note": "Nothing survives above ground; may be better as a second fact at the Pumphouse",
+    "sources": [
+     {
+      "key": "BHO-manors",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp253-263"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Case of the Pattern Maker",
+  "order": 9,
+  "spots": [
+   {
+    "name": "William Morris Gallery",
+    "lat": 51.5913,
+    "lng": -0.0204,
+    "co": "H",
+    "fact": "William Morris lived here from 1848 to 1856 with his mother and eight brothers and sisters.",
+    "lookFor": "The plaque reading \"lived here 1848 - 1856\"",
+    "note": "He was 14 to 22, so not \"as a teenager\" throughout",
+    "sources": [
+     {
+      "key": "WMG",
+      "url": "https://wmgallery.org.uk/?p=453"
+     },
+     {
+      "key": "LR-Morris",
+      "url": "https://londonremembers.com/memorials/william-morris-and-edward-lloyd"
+     }
+    ]
+   },
+   {
+    "name": "The listed phone box",
+    "lat": 51.5909,
+    "lng": -0.0203,
+    "co": "M",
+    "fact": "This red phone box is a protected building, just like the big house behind it. It is made of cast iron.",
+    "lookFor": "The red phone box",
+    "note": "Do not ask children to count boxes",
+    "sources": [
+     {
+      "key": "BLB-K6",
+      "url": "https://britishlistedbuildings.co.uk/101357624-k6-telephone-kiosk-outside-william-morris-gallery-forest-road-william-morris-ward"
+     }
+    ]
+   },
+   {
+    "name": "The moat and island",
+    "lat": 51.5925,
+    "lng": -0.0203,
+    "co": "M",
+    "fact": "The Morris children went boating and fishing on this moat in summer and skating on it in winter. The moat is older than the house.",
+    "lookFor": "The island in the middle",
+    "note": "",
+    "sources": [
+     {
+      "key": "WMG",
+      "url": "https://wmgallery.org.uk/?p=453"
+     },
+     {
+      "key": "BHO-intro",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp240-250"
+     }
+    ]
+   },
+   {
+    "name": "The time capsule lawn",
+    "lat": 51.5916,
+    "lng": -0.0204,
+    "co": "L",
+    "fact": "Lloyd Park opened on 28 July 1900. Exactly 100 years later, a time capsule was buried in this lawn.",
+    "lookFor": "Site visit",
+    "note": "No source says the spot is marked",
+    "sources": [
+     {
+      "key": "LGT",
+      "url": "https://londongardenstrust.org/conservation/inventory/site-record/?ID=WAL049"
+     }
+    ]
+   },
+   {
+    "name": "Pagoda Monoform",
+    "lat": 51.5931,
+    "lng": -0.0207,
+    "co": "M",
+    "fact": "This steel sculpture is called Pagoda Monoform. Artist Jack Gardner made it in 1991.",
+    "lookFor": "The steel sculpture",
+    "note": "Confirm it is still there",
+    "sources": [
+     {
+      "key": "WP-Art",
+      "url": "https://en.wikipedia.org/wiki/List_of_public_art_in_the_London_Borough_of_Waltham_Forest"
+     }
+    ]
+   },
+   {
+    "name": "The William Morris mural",
+    "lat": 51.5912,
+    "lng": -0.0194,
+    "co": "H",
+    "fact": "Local people voted to choose the pattern behind William Morris's face on this 2016 mural, from six of his own designs.",
+    "lookFor": "Morris's portrait and the leafy pattern behind it",
+    "note": "Seen August 2024",
+    "sources": [
+     {
+      "key": "ATMA",
+      "url": "https://atma-art.com/projects/william-morris"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Case of the Buried Scroll",
+  "order": 10,
+  "spots": [
+   {
+    "name": "Town Hall entrance",
+    "lat": 51.5912,
+    "lng": -0.0136,
+    "co": "H",
+    "fact": "A time capsule was put under the foundation stone in 1938. Inside is a scroll signed by one child from each local school.",
+    "lookFor": "Small carved panels of building jobs on the entrance pillars; the green clock tower",
+    "note": "Sources disagree on the number of carvings; no counting question",
+    "sources": [
+     {
+      "key": "WF-FS",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2023-03/FS%20Trail%20Info%20Booklet_2023.pdf"
+     }
+    ]
+   },
+   {
+    "name": "The Fellowship Fountain",
+    "lat": 51.5907,
+    "lng": -0.0136,
+    "co": "M",
+    "fact": "In the Second World War the round pool here was an emergency water tank for fighting fires. Today's fountain has 144 jets.",
+    "lookFor": "The big central jet",
+    "note": "Jets may be off in winter",
+    "sources": [
+     {
+      "key": "WF-FS",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2023-03/FS%20Trail%20Info%20Booklet_2023.pdf"
+     }
+    ]
+   },
+   {
+    "name": "The Assembly Hall",
+    "lat": 51.5911,
+    "lng": -0.0124,
+    "co": "M",
+    "fact": "Carved on the front is a William Morris line: \"Fellowship is life, lack of fellowship is death\".",
+    "lookFor": "The carved words; two mask faces, one happy and one sad",
+    "note": "",
+    "sources": [
+     {
+      "key": "WF-FS",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2023-03/FS%20Trail%20Info%20Booklet_2023.pdf"
+     }
+    ]
+   },
+   {
+    "name": "The war memorial",
+    "lat": 51.5906,
+    "lng": -0.0124,
+    "co": "H",
+    "fact": "This memorial was unveiled in 1922 outside what is now the William Morris Gallery, and moved here about forty years later.",
+    "lookFor": "The statue of a woman",
+    "note": "A place of remembrance; word the question gently",
+    "sources": [
+     {
+      "key": "LR-War",
+      "url": "https://londonremembers.com/memorials/waltham-forest-town-hall-war-memorial"
+     },
+     {
+      "key": "HE-1418595",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1418595"
+     }
+    ]
+   },
+   {
+    "name": "The five stone giants",
+    "lat": 51.5916,
+    "lng": -0.0136,
+    "co": "M",
+    "fact": "Five giant stone figures stand here: Education, Fellowship, Motherhood, Recreation and Work. Fellowship has the face of William Morris.",
+    "lookFor": "The name carved under each figure",
+    "note": "Behind the Town Hall; check when the garden is open",
+    "sources": [
+     {
+      "key": "WF-FS",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2023-03/FS%20Trail%20Info%20Booklet_2023.pdf"
+     }
+    ]
+   },
+   {
+    "name": "The Arch",
+    "lat": 51.5919,
+    "lng": -0.0134,
+    "co": "M",
+    "fact": "This six-metre arch by sculptor Henry Moore looks like stone or bone, but is made of fibreglass.",
+    "lookFor": "The arch you can look through",
+    "note": "On loan until 2028 only",
+    "sources": [
+     {
+      "key": "Moore",
+      "url": "https://henry-moore.org/press/the-arch-installed-to-celebrate-new-queen-elizabeth-ii-memorial-garden/"
+     }
+    ]
+   },
+   {
+    "name": "The Walthamstow Beacon",
+    "lat": 51.5908,
+    "lng": -0.0146,
+    "co": "L",
+    "fact": "This beacon was put up to mark the year 2000. It has been lit for special occasions since, including the London Olympics.",
+    "lookFor": "The metal fire basket on top of the pole",
+    "note": "Building work nearby; confirm it is still there",
+    "sources": [
+     {
+      "key": "WF-FS",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2023-03/FS%20Trail%20Info%20Booklet_2023.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Case of Clay Street",
+  "order": 11,
+  "spots": [
+   {
+    "name": "The Bell",
+    "lat": 51.5903,
+    "lng": -0.0183,
+    "co": "M",
+    "fact": "Forest Road was called Clay Street, after the clay soil, until 1886. The Bell was already here when it had that name.",
+    "lookFor": "The pub sign",
+    "note": "",
+    "sources": [
+     {
+      "key": "BHO-intro",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp240-250"
+     },
+     {
+      "key": "Pubwiki",
+      "url": "https://pubwiki.co.uk/EssexPubs/Walthamstow/bell.shtml"
+     }
+    ]
+   },
+   {
+    "name": "The pixel ghost",
+    "lat": 51.5903,
+    "lng": -0.017,
+    "co": "H",
+    "fact": "The artist Invader makes pictures from small tiles, like video-game pixels. This ghost in a bowler hat is about three metres wide.",
+    "lookFor": "A pixel ghost in a bowler hat",
+    "note": "On the side of the Bell. Seen August 2024",
+    "sources": [
+     {
+      "key": "Echo-Bell",
+      "url": "https://walthamforestecho.co.uk/iconic-street-art-outside-walthamstow-pub-painted-over"
+     }
+    ]
+   },
+   {
+    "name": "The Tramway Offices",
+    "lat": 51.5939,
+    "lng": -0.0192,
+    "co": "M",
+    "fact": "Walthamstow's own electric trams started running in June 1905, and this was their office.",
+    "lookFor": "The words \"Tramway Offices\" in the stone",
+    "note": "Now flats; stand on the opposite pavement",
+    "sources": [
+     {
+      "key": "BTO",
+      "url": "https://www.britishtramsonline.co.uk/news/?p=35032"
+     },
+     {
+      "key": "HE-1065573",
+      "url": "https://historicengland.org.uk/listing/the-list/list-entry/1065573"
+     }
+    ]
+   },
+   {
+    "name": "Sir George Monoux College",
+    "lat": 51.5953,
+    "lng": -0.0148,
+    "co": "H",
+    "fact": "This school was founded in 1527 by Sir George Monoux, once Lord Mayor of London. It moved to this building in 1927.",
+    "lookFor": "Site visit",
+    "note": "",
+    "sources": [
+     {
+      "key": "WP-Monoux",
+      "url": "https://en.wikipedia.org/wiki/Sir_George_Monoux_College"
+     }
+    ]
+   },
+   {
+    "name": "Waltham Forest College",
+    "lat": 51.5913,
+    "lng": -0.0102,
+    "co": "H",
+    "fact": "This college opened in 1938. Its art students included the film-makers Ken Russell and Peter Greenaway and the singer Ian Dury.",
+    "lookFor": "A plaque near the main steps",
+    "note": "A wartime \"HMS Shrapnel\" story exists but is disputed; not used",
+    "sources": [
+     {
+      "key": "LR-College",
+      "url": "https://londonremembers.com/memorials/waltham-forest-college-alumni"
+     }
+    ]
+   },
+   {
+    "name": "Thorpe Coombe",
+    "lat": 51.5903,
+    "lng": -0.0068,
+    "co": "L",
+    "fact": "This old mansion became a maternity hospital in 1934, and babies were born here until 1973.",
+    "lookFor": "The old brick house front",
+    "note": "Now a health unit; stay on the pavement and ask only about the building",
+    "sources": [
+     {
+      "key": "WP-Thorpe",
+      "url": "https://en.wikipedia.org/wiki/Thorpe_Coombe_Hospital"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Case of Factory Lane",
+  "order": 12,
+  "spots": [
+   {
+    "name": "The Shying Horse",
+    "lat": 51.5872,
+    "lng": -0.0408,
+    "co": "H",
+    "fact": "Sculptor David McFall shaped this black horse in 1968 for the new Victoria line station. It is fibreglass, not metal.",
+    "lookFor": "The black horse on its blue mosaic",
+    "note": "",
+    "sources": [
+     {
+      "key": "McFall",
+      "url": "https://www.davidmcfall.co.uk/page145.html"
+     }
+    ]
+   },
+   {
+    "name": "The Standard",
+    "lat": 51.5873,
+    "lng": -0.0403,
+    "co": "M",
+    "fact": "A pub on this corner was a live music venue for about 25 years. A new music venue has been built into the basement of the building here now.",
+    "lookFor": "Site visit",
+    "note": "The new venue had no opening date as of August 2026",
+    "sources": [
+     {
+      "key": "Echo-Standard",
+      "url": "https://walthamforestecho.co.uk/2026/08/27/no-opening-date-in-sight-for-long-promised-walthamstow-music-venue/"
+     }
+    ]
+   },
+   {
+    "name": "The bus factory",
+    "lat": 51.588,
+    "lng": -0.0402,
+    "co": "L",
+    "fact": "London's famous B-type buses were built in a factory on this lane from 1910. Hundreds later carried soldiers in the First World War.",
+    "lookFor": "Site visit",
+    "note": "Exact factory site unconfirmed; no plaque found",
+    "sources": [
+     {
+      "key": "WP-Btype",
+      "url": "https://en.wikipedia.org/wiki/LGOC_B-type"
+     },
+     {
+      "key": "BHO-econ",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp263-275"
+     }
+    ]
+   },
+   {
+    "name": "Gnome House",
+    "lat": 51.5887,
+    "lng": -0.0401,
+    "co": "H",
+    "fact": "A factory was set up on this lane in 1914 to build Gnome aeroplane engines. This building keeps the engine's name.",
+    "lookFor": "The name \"Gnome House\"",
+    "note": "The link between this building and the works is indirect",
+    "sources": [
+     {
+      "key": "WP-Hooker",
+      "url": "https://en.wikipedia.org/wiki/Peter_Hooker"
+     }
+    ]
+   },
+   {
+    "name": "Blackhorse Workshop",
+    "lat": 51.5916,
+    "lng": -0.0391,
+    "co": "H",
+    "fact": "This old factory reopened in 2014 as a public workshop where anyone can come and use tools to make things.",
+    "lookFor": "Painted signs on the front",
+    "note": "",
+    "sources": [
+     {
+      "key": "GLA-BW",
+      "url": "https://www.london.gov.uk/press-releases-6026"
+     }
+    ]
+   },
+   {
+    "name": "The toy soldier factory",
+    "lat": 51.5905,
+    "lng": -0.0374,
+    "co": "H",
+    "fact": "Britains made toy soldiers and farm animals here. Hundreds worked in the factory, and thousands more painted toys in their own homes.",
+    "lookFor": "The words \"SUTHERLAND HOUSE\" on the front",
+    "note": "Dates disputed, so left out",
+    "sources": [
+     {
+      "key": "WF-Route12",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2025-05/Route%2012%20-%20Waltham%20Forest%27s%20Industrial%20Past.pdf"
+     }
+    ]
+   },
+   {
+    "name": "William Morris Hall",
+    "lat": 51.588,
+    "lng": -0.029,
+    "co": "L",
+    "fact": "Volunteers built this hall themselves in 1909. Local people paid for it and named it after William Morris.",
+    "lookFor": "The heritage plaque",
+    "note": "Coordinates must be checked",
+    "sources": [
+     {
+      "key": "LR-WMHall",
+      "url": "https://londonremembers.com/memorials/william-morris-hall"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Case of the Marsh Flyer",
+  "order": 13,
+  "spots": [
+   {
+    "name": "The Ferry Boat Inn",
+    "lat": 51.5869,
+    "lng": -0.0525,
+    "co": "H",
+    "fact": "This pub dates from the early 1700s and is named after the ferry that once carried people across the River Lea.",
+    "lookFor": "The pub's name sign",
+    "note": "Busy road; stand on the Wetlands side",
+    "sources": [
+     {
+      "key": "BLB-Ferry",
+      "url": "https://britishlistedbuildings.co.uk/101293606-the-ferry-boat-inn-high-street-ward"
+     }
+    ]
+   },
+   {
+    "name": "The Engine House",
+    "lat": 51.5864,
+    "lng": -0.0515,
+    "co": "M",
+    "fact": "Built in 1894 to pump water. Its new tower has 54 nest boxes for swifts, and bats roost inside.",
+    "lookFor": "The tall brick tower with small holes",
+    "note": "Do not ask children to count the holes",
+    "sources": [
+     {
+      "key": "LWT",
+      "url": "https://wildlondon.org.uk/node/2311"
+     },
+     {
+      "key": "WP-Wetlands",
+      "url": "https://en.wikipedia.org/wiki/Walthamstow_Wetlands"
+     }
+    ]
+   },
+   {
+    "name": "Coppermill Tower",
+    "lat": 51.5772,
+    "lng": -0.0522,
+    "co": "L",
+    "fact": "This mill once rolled copper, and copper penny tokens were probably made here about 200 years ago.",
+    "lookFor": "The square brick tower",
+    "note": "Keep \"probably\"",
+    "sources": [
+     {
+      "key": "BHO-econ",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp263-275"
+     }
+    ]
+   },
+   {
+    "name": "The head-down bridge",
+    "lat": 51.5745,
+    "lng": -0.053,
+    "co": "L",
+    "fact": "This railway bridge is so low that cyclists have to duck. Its sign gives the height as 1.5 metres.",
+    "lookFor": "The height sign",
+    "note": "Sign wording from 2020; confirm",
+    "sources": [
+     {
+      "key": "WF-Route11",
+      "url": "https://www.walthamforest.gov.uk/sites/default/files/2025-05/Route%20Eleven%20-%20Planes%2C%20Bikes%20%26%20Automobiles.pdf"
+     }
+    ]
+   },
+   {
+    "name": "A. V. Roe's arches",
+    "lat": 51.5682,
+    "lng": -0.0508,
+    "co": "M",
+    "fact": "In 1909 Alliott Verdon Roe built a plane under these arches. Its wings were covered in brown paper, and it flew 900 feet across the marsh.",
+    "lookFor": "The blue plaque on the arch",
+    "note": "Say \"first all-British powered flight\", never \"first flight in Britain\"",
+    "sources": [
+     {
+      "key": "EH-Roe",
+      "url": "https://www.english-heritage.org.uk/visit/blue-plaques/alliot-verdon-roe"
+     },
+     {
+      "key": "WP-Roe",
+      "url": "https://en.wikipedia.org/wiki/Roe_I_Triplane"
+     }
+    ]
+   },
+   {
+    "name": "Bomb Crater Pond",
+    "lat": 51.5669,
+    "lng": -0.0487,
+    "co": "H",
+    "fact": "This pond is a bomb crater. A rocket landed here in February 1945. Nobody was killed, and the hole slowly filled with water.",
+    "lookFor": "The pond, seen from the footpath",
+    "note": "",
+    "sources": [
+     {
+      "key": "WP-Crater",
+      "url": "https://en.wikipedia.org/wiki/Bomb_Crater_Pond_(Walthamstow)"
+     }
+    ]
+   },
+   {
+    "name": "Douglas Eyre playing fields",
+    "lat": 51.5808,
+    "lng": -0.041,
+    "co": "H",
+    "fact": "These fields have been kept for sport since 1909. A path a mile long runs round the edge.",
+    "lookFor": "Site visit",
+    "note": "Check public access",
+    "sources": [
+     {
+      "key": "LPFF",
+      "url": "https://www.lpff.org.uk/?p=73"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Case of the Silent Films",
+  "order": 14,
+  "spots": [
+   {
+    "name": "Wood Street station",
+    "lat": 51.5864,
+    "lng": -0.0021,
+    "co": "H",
+    "fact": "This station opened in 1873. The Victoria line was once planned to end here, but it stops at Walthamstow Central instead.",
+    "lookFor": "Site visit",
+    "note": "",
+    "sources": [
+     {
+      "key": "WP-WoodSt",
+      "url": "https://en.wikipedia.org/wiki/Wood_Street_railway_station"
+     },
+     {
+      "key": "BHO-intro",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp240-250"
+     }
+    ]
+   },
+   {
+    "name": "Wood Street Indoor Market",
+    "lat": 51.5885,
+    "lng": -0.0049,
+    "co": "M",
+    "fact": "This market began in 1912 as a cinema. About 900 people squeezed onto long wooden benches to watch silent films.",
+    "lookFor": "The long, narrow entrance passage",
+    "note": "Check how much of the market remains",
+    "sources": [
+     {
+      "key": "CT-22762",
+      "url": "https://cinematreasures.org/theaters/22762"
+     }
+    ]
+   },
+   {
+    "name": "The old butcher's shop",
+    "lat": 51.5893,
+    "lng": -0.0043,
+    "co": "H",
+    "fact": "This little wooden shop is over 200 years old. The Jones family began a butcher's business here in 1790 that lasted until the 1970s.",
+    "lookFor": "The blue plaque; the overlapping wooden boards",
+    "note": "",
+    "sources": [
+     {
+      "key": "OP-41030",
+      "url": "https://openplaques.org/plaques/41030"
+     }
+    ]
+   },
+   {
+    "name": "The Beryl Swain mural",
+    "lat": 51.5881,
+    "lng": -0.0044,
+    "co": "H",
+    "fact": "Beryl Swain was born round the corner in 1936. In 1962 she became the first woman to race solo in the Isle of Man TT motorbike race.",
+    "lookFor": "The painted portrait of Beryl",
+    "note": "Last dated sighting 2021",
+    "sources": [
+     {
+      "key": "WP-Art",
+      "url": "https://en.wikipedia.org/wiki/List_of_public_art_in_the_London_Borough_of_Waltham_Forest"
+     }
+    ]
+   },
+   {
+    "name": "Picture House Mews",
+    "lat": 51.5843,
+    "lng": -0.0006,
+    "co": "M",
+    "fact": "A film studio stood here from 1914 to 1921, when all films were silent.",
+    "lookFor": "The blue plaque with two dates",
+    "note": "Use the plaque's dates",
+    "sources": [
+     {
+      "key": "LR-Cunard",
+      "url": "https://londonremembers.com/memorials/cunard-broadwest-film-studio"
+     }
+    ]
+   },
+   {
+    "name": "The Clock House",
+    "lat": 51.583,
+    "lng": -0.0007,
+    "co": "M",
+    "fact": "This house was built about 300 years ago for a Dutch merchant, Sir Jacob Jacobson. His garden lake was called \"Sir Jacob's Water\".",
+    "lookFor": "Site visit",
+    "note": "Now flats",
+    "sources": [
+     {
+      "key": "BHO-intro",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp240-250"
+     }
+    ]
+   },
+   {
+    "name": "The first film studio",
+    "lat": 51.5818,
+    "lng": -0.0003,
+    "co": "M",
+    "fact": "In 1910 the Gobbett brothers built Walthamstow's first film studio here.",
+    "lookFor": "The blue plaque; find the brothers' surname",
+    "note": "",
+    "sources": [
+     {
+      "key": "LR-Precision",
+      "url": "https://londonremembers.com/memorials/precision-film-studio"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "title": "The Case of the Neon",
+  "order": 15,
+  "spots": [
+   {
+    "name": "God's Own Junkyard",
+    "lat": 51.584,
+    "lng": -0.0082,
+    "co": "H",
+    "fact": "The Bracey family have made neon signs since 1952. Their glowing signs have appeared in films including Batman.",
+    "lookFor": "Site visit",
+    "note": "Inside an industrial estate yard; open Friday to Sunday",
+    "sources": [
+     {
+      "key": "WP-GOJ",
+      "url": "https://en.wikipedia.org/wiki/God%27s_Own_Junkyard"
+     }
+    ]
+   },
+   {
+    "name": "The four boxes mural",
+    "lat": 51.5835,
+    "lng": -0.0084,
+    "co": "M",
+    "fact": "The artist ZED1 painted four boxes here, each holding one member of a family stuck indoors during the pandemic.",
+    "lookFor": "Four coloured panels; a pug with a hammer; a squirrel",
+    "note": "Recorded March 2026. Check one panel's imagery suits the age group",
+    "sources": [
+     {
+      "key": "SAC-ZED1",
+      "url": "https://streetartcities.com/markers/14af6925-3cb0-4efb-ad85-e0f69533d6d1"
+     }
+    ]
+   },
+   {
+    "name": "Walthamstow House",
+    "lat": 51.5897,
+    "lng": -0.0074,
+    "co": "M",
+    "fact": "This mansion was built around 1772. The wealthy Wigram family lived here for sixty years.",
+    "lookFor": "A plaque to Sir Robert Wigram",
+    "note": "A school site; pavement only",
+    "sources": [
+     {
+      "key": "BHO-intro",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp240-250"
+     }
+    ]
+   },
+   {
+    "name": "Shernhall Street",
+    "lat": 51.585,
+    "lng": -0.0078,
+    "co": "L",
+    "fact": "This street is named after a stream. Its old name meant \"filth stream\", and the street used to flood.",
+    "lookFor": "A \"Shernhall Street\" sign",
+    "note": "Pick a sign on site",
+    "sources": [
+     {
+      "key": "BHO-intro",
+      "url": "https://www.british-history.ac.uk/vch/essex/vol6/pp240-250"
+     }
+    ]
+   }
+  ]
+ }
+]
