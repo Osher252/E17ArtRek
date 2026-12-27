@@ -31,7 +31,14 @@ const ok = (c, m) => { console.log(`${c ? 'PASS' : 'FAIL'}  ${m}`); if (!c) proc
     await p.mouse.click(box.x + 12 + (lng - at.lng) * px, box.y + 12 - (lat - at.lat) * px / k);
     await p.waitForTimeout(2300);
   };
-  const pins = () => p.locator('.pin:not(.pin-solved)').count();
+  const near = () => p.locator('.pin-near').count();
+  // Taps the marker drawn at a place, the way a finger would.
+  const tapPin = async (lat, lng) => {
+    const at = await p.evaluate(() => JSON.parse(localStorage.getItem('td:demo:place') || '{"lat":51.583,"lng":-0.0198}'));
+    const box = await p.locator('.me').boundingBox();
+    const px = 256 * 2 ** 16 / 360, k = Math.cos(at.lat * Math.PI / 180);
+    await p.mouse.click(box.x + 12 + (lng - at.lng) * px, box.y + 12 - (lat - at.lat) * px / k);
+  };
 
   await p.goto(`${base}/?demo=1`);
   await p.getByText('Every street in Walthamstow').waitFor(); await shot(p, '01-welcome');
@@ -41,16 +48,21 @@ const ok = (c, m) => { console.log(`${c ? 'PASS' : 'FAIL'}  ${m}`); if (!c) proc
   ok(await p.getByText('Nearest secret').isVisible(), 'joined, and Home shows the ring'); await shot(p, '04-home');
 
   await link('Map'); await p.waitForTimeout(500); await shot(p, '05-map');
-  ok(await pins() === 0, 'no unsolved marker at the start');
+  ok(await p.locator('.pin').count() === 95 && await p.locator('.pin-solved').count() === 6, 'all 95 spots are on the map, six of them solved');
+  ok(await near() === 0, 'nothing is open from the station');
+  await tapPin(51.5843, -0.0213); await p.getByText('steps away').waitFor(); await shot(p, '05b-far');
+  ok(await p.getByRole('link', { name: 'Open the case' }).count() === 0, 'a spot far away shows its distance and cannot be opened');
+  await click('Close');
   await p.evaluate(() => { window.tones = []; });
   await walk(51.58345, -0.0212);           // about 100 m from the library
   const early = await tones(880);
-  ok(early.length > 0 && await pins() === 0, `ticks heard (${early.length}) with no marker on the map`); await shot(p, '06-ticks');
+  ok(early.length > 0 && await near() === 0, `ticks heard (${early.length}) at about 100 m, still locked`); await shot(p, '06-ticks');
   await walk(51.58385, -0.02128);          // about 50 m away
   await p.waitForTimeout(4300);
   const t = await tones(880); const gap = t.at(-1) - t.at(-2);
-  ok(gap > 1700 && gap < 2300 && await pins() === 0, `ticks have sped up to every ${gap} ms, still no marker`);
-  await walk(51.5843, -0.0213);
+  ok(gap > 1700 && gap < 2300 && await near() === 0, `ticks have sped up to every ${gap} ms at about 50 m, still locked`);
+  await tapPin(51.5843, -0.0213); await click('Demo: walk there'); await p.waitForTimeout(2300);
+  ok(await near() >= 1 && await p.getByText('You are close enough').isVisible(), 'on arrival the spot lights up and its card unlocks'); await shot(p, '06b-near');
   ok((await tones(784)).length > 0, 'arrival chime played');
   await link('Open the case'); await p.getByText('leads this one').waitFor(); await shot(p, '07-spot');
   ok(await p.getByText('Fox leads this one').isVisible(), 'the first detective leads');
@@ -65,7 +77,7 @@ const ok = (c, m) => { console.log(`${c ? 'PASS' : 'FAIL'}  ${m}`); if (!c) proc
   await link('Phone away');
 
   await link('Map'); await p.waitForTimeout(300);
-  await walk(51.5830, -0.0216); await walk(51.5822, -0.0218); await link('Open the case');
+  await tapPin(51.5822, -0.0218); await click('Demo: walk there'); await p.waitForTimeout(2300); await link('Open the case');
   await p.getByText('leads this one').waitFor();
   ok(await p.getByText('Owl leads this one').isVisible(), 'the lead has moved on');
   await click('Open the case'); await p.getByRole('button', { name: 'We are ready' }).or(p.getByRole('button', { name: 'Old-fashioned coats' })).first().waitFor({ timeout: 60000 });

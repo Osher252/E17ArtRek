@@ -1,6 +1,6 @@
 # Time Detectives
 
-A working mock-up of a phone game for the Walthamstow Art Trail. Families walk, clear the fog, listen, look closely and answer one question per spot. Every fact comes from `content/time-detectives-content.md`.
+A working mock-up of a phone game for the Walthamstow Art Trail. Every secret spot is on the map from the start, but each opens only when the family is within 40 m. Then they listen, look closely and answer one question. Every fact comes from `content/time-detectives-content.md`.
 
 ## Run it
 
@@ -24,11 +24,11 @@ Open `http://localhost:5173/?demo=1`. Without `?demo=1`, a desktop only shows "l
 
 ## The demo script
 
-Before the meeting: use Chrome or Safari, turn the sound up, press **Reset demo**. With no internet the streets under the fog are blank, but everything else works.
+Before the meeting: use Chrome or Safari, turn the sound up, press **Reset demo**. With no internet the streets on the map are blank, but everything else works.
 
 1. Open `/?demo=1`. Join: pick a name, a school, two children, two animals, **Start**, then how you are travelling.
-2. **Map.** You are at Walthamstow Central. Tap about a thumb's width up and to the left, into the fog. It clears, and a tick sounds with nothing on the map.
-3. Tap a little closer each time. The ticks speed up, then the arrival chime plays. The nearest secrets that way are Lime Tree Walk and Walthamstow Library.
+2. **Map.** You are at Walthamstow Central and every spot shows. Tap the nearest "?" up and to the left. Its card gives the riddle and the distance, but it will not open. The dashed ring around you is the 40 m reach.
+3. Press **Demo: walk there** (or tap streets to walk by hand). Ticks speed up on the way, then the arrival chime plays, the spot lights up and its card unlocks. The secrets that way are Lime Tree Walk and Walthamstow Library.
 4. **Open the case.** Listen. Miss once ("Look again"), then get it right. The clue card is stamped.
 5. **Close a case.** The demo player starts with The Case of the Bright Lights one spot short. From the station, the last one, the duelling men mural, is left and slightly down (about 165 m). Solve it.
 6. **Jump to 6pm** and read the evening report. **Schools** has moved too.
@@ -85,9 +85,9 @@ It is a static site: build with `npm run build` and serve `dist/`. Every path mu
 
 ## Decisions the brief did not cover
 
-- **Markers wait for the ears.** The fog clears at 120 m but ticks only quicken at 100 m, so markers would appear first. An unsolved spot's marker is therefore held back while the family is within ticking range and has not arrived.
+- **No fog (changed after the brief).** The brief hid the map under fog and found spots by ear. Now every spot shows from the start and unlocks within 40 m, or by its window sticker. A spot's name stays hidden until it is solved; its riddle and distance do not. Ticks remain, as the cue for pocket mode. The big screen shows every spot, with solved ones in green.
 - **Demo time** is a pretend Saturday, 5 June 2027, from 10:00. It is not a real trail date.
-- **The demo head start:** the player joins with six spots of case 4 already solved "yesterday", so one find closes a case. Those outside the opening patch stay under fog.
+- **The demo head start:** the player joins with six spots of case 4 already solved "yesterday", so one find closes a case.
 - **The town meter follows the 18:00 cut-off** on every family screen, like the schools board. The organisers' dashboard is live.
 - **The rumour** depends only on what was unsolved at that 18:00. A family gets none before its first evening.
 - **"Today" in the report** is the calendar day so far.

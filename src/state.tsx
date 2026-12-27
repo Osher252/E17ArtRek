@@ -1,13 +1,12 @@
 import { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
 import type { Case, Family, Find, Method, Spot, Travel, Tries } from './game/types';
-import { addFogPoint, clearAround, huntedIds, metres, nearest, percentRevealed, TICK_MS, updateShown, WARM_M, warmth, isAtSpot, MAX_ACCURACY_M } from './game/geo';
-import type { LatLng } from './game/types';
+import { metres, nearest, TICK_MS, WARM_M, warmth, isAtSpot, MAX_ACCURACY_M } from './game/geo';
 import { closedCases, scoreFind, ticketCount, totalPoints, visibleSpots, type Score } from './game/scoring';
 import { schoolsBoard, townPercent, type SchoolRow } from './game/boards';
 import { rumourFor } from './game/rumour';
 import { lastCutoff, londonDay } from './game/time';
 import { hashClaimCode, makeClaimCode } from './game/identity';
-import { demoHeadStart, DEMO_CENTRE, DEMO_START } from './data/demo';
+import { demoHeadStart, DEMO_START } from './data/demo';
 import type { DataStore, World } from './data/store';
 import { DEMO, clear, newId, read, write } from './device/mode';
 import { jumpToSix, now as clock, saveClock } from './device/clock';
@@ -22,7 +21,7 @@ type Solved = Score & { find: Find };
 type Game = {
   store: DataStore; world: World; now: Date; loc: LocState; identity: Identity | null; quiet: boolean; setQuiet: (q: boolean) => void;
   spots: Spot[]; cases: Case[]; mine: Find[]; solved: Set<string>; unsolved: Spot[]; closed: Case[]; tickets: number; points: number;
-  fog: LatLng[]; shown: string[]; revealed: number; rumour: Spot | null; board: SchoolRow[]; town: number; cutoff: Date;
+  rumour: Spot | null; board: SchoolRow[]; town: number; cutoff: Date;
   hereSpot: Spot | null; tags: Set<string>; tag: (s: Spot) => void;
   refresh: () => Promise<void>; join: (nickname: string, schoolId: string | null, animals: string[]) => Promise<void>;
   solve: (spot: Spot, tries: Tries, method: Method) => Promise<Solved | null>;
@@ -36,8 +35,6 @@ export function GameProvider({ store, first, children }: { store: DataStore; fir
   const [now, setNow] = useState(clock);
   const [identity, setIdentity] = useState<Identity | null>(() => read('me', null));
   const [quiet, setQuietState] = useState(() => read('quiet', false));
-  const [fog, setFog] = useState<LatLng[]>(() => read('fog', DEMO ? [DEMO_CENTRE] : []));
-  const [shown, setShown] = useState<string[]>(() => read('shown', []));
   const [tags, setTags] = useState<Set<string>>(new Set());
   const loc = useSyncExternalStore(subscribeLocation, getLocation);
 
@@ -67,16 +64,10 @@ export function GameProvider({ store, first, children }: { store: DataStore; fir
   const town = useMemo(() => townPercent(spots, world.finds, cutoff), [spots, world.finds, cutoff]);
   const rumour = useMemo(() => (identity ? rumourFor(identity.family, cutoff, spots, mine) : null), [identity, cutoff, spots, mine]);
 
-  // The fog lives on this phone only.
   const { fix } = loc;
-  useEffect(() => { if (fix && fix.accuracy <= MAX_ACCURACY_M && identity) setFog((p) => addFogPoint(p, fix)); }, [fix, identity]);
-  useEffect(() => { write('fog', fog); }, [fog]);
+  // Earlier versions kept a trail of cleared ground on the phone. Nothing needs it now.
+  useEffect(() => clear(['fog', 'shown']), []);
   const near = useMemo(() => nearest(fix, unsolved), [fix, unsolved]);
-  const hunted = huntedIds(fix, unsolved);
-  const huntedKey = hunted.join();
-  useEffect(() => { setShown((s) => updateShown(s, fog, spots, hunted)); }, [fog, spots, huntedKey]);
-  useEffect(() => { write('shown', shown); }, [shown]);
-  const revealed = useMemo(() => percentRevealed(fog, spots), [fog, spots]);
   const hereSpot = near && isAtSpot(near.spot, fix, false) ? near.spot : null;
 
   const saveMe = (me: Identity) => { write('me', me); setIdentity(me); };
@@ -109,12 +100,12 @@ export function GameProvider({ store, first, children }: { store: DataStore; fir
     } finally { busy.current = false; }
   };
 
-  const tag = useCallback((s: Spot) => { setTags((t) => new Set(t).add(s.id)); setFog((p) => clearAround(p, s)); }, []);
+  const tag = useCallback((s: Spot) => { setTags((t) => new Set(t).add(s.id)); }, []);
 
   const value: Game = {
     store, world, now, loc, identity, quiet, setQuiet: (q) => { write('quiet', q); setQuietState(q); },
     spots, cases, mine, solved, unsolved, closed, tickets: ticketCount(solved.size, closed.length), points: totalPoints(mine),
-    fog, shown, revealed, rumour, board, town, cutoff, hereSpot, tags, tag, refresh, join, solve, update,
+    rumour, board, town, cutoff, hereSpot, tags, tag, refresh, join, solve, update,
     toSix: () => { jumpToSix(); update({ reportDay: '' }); void refresh(); },
   };
   return <Ctx.Provider value={value}>{children}</Ctx.Provider>;
@@ -122,7 +113,7 @@ export function GameProvider({ store, first, children }: { store: DataStore; fir
 
 /** Forgets this phone's agency (and, in demo mode, puts the whole pretend town back). */
 export function resetPhone() {
-  clear(DEMO ? undefined : ['me', 'fog', 'shown', 'quiet', 'own']);
+  clear(DEMO ? undefined : ['me', 'quiet', 'own']);
   location.assign('/');
 }
 

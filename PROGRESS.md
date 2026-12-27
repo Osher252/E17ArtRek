@@ -7,3 +7,5 @@
 **Phase C, artists, organisers and paper.** In demo mode an artist's recording was sent, approved in Studio and played at its spot from the sticker link; a winner was drawn and a claim code confirmed. The dashboard, big screen, CSV and three print pages work.
 
 **Phase D, the real world.** `schema.sql` and `seed.sql` were run in an embedded Postgres behind a stand-in for Supabase's API, not in a real Supabase project. Against that: two phones in different schools saw each other's points after 18:00 and not before; a clip uploaded from one device played on another after approval; a find made with no signal was kept and sent once; the public key was refused everything it should be. Location refused, poor accuracy, out of hours and microphone refused were each checked.
+
+**After the brief: fog removed.** The paragraphs above describe the first version. Every spot now shows on the map and unlocks within 40 m; see "Decisions" in the README.

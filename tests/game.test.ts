@@ -7,7 +7,7 @@ import { rumourFor } from '../src/game/rumour';
 import { drawEntries, drawWinner } from '../src/game/draw';
 import { ADJECTIVES, ANIMALS, CODE_ALPHABET, hashClaimCode, makeClaimCode, sha256 } from '../src/game/identity';
 import { isPlayingTime, lastCutoff, londonDay, londonTime } from '../src/game/time';
-import { addFogPoint, clearAround, huntedIds, isAtSpot, isCleared, isStill, percentRevealed, steps, TICK_MS, updateShown, warmth } from '../src/game/geo';
+import { isAtSpot, isStill, steps, TICK_MS, warmth } from '../src/game/geo';
 import { SEED_CASES, SEED_SCHOOLS, SEED_SPOTS } from '../src/data/seed';
 
 const spots = visibleSpots(SEED_SPOTS, true);
@@ -78,7 +78,7 @@ describe('rumour', () => {
   it('skips evenings before the family joined', () => expect(rumourFor(family('n', null, at(9)), at(18, 0, '2027-06-04'), spots, [])).toBeNull());
 });
 
-describe('places and fog', () => {
+describe('places', () => {
   const here = { lat: 51.583, lng: -0.0198 };
   const north = (m: number) => ({ lat: here.lat + m / 111195, lng: here.lng });
   const fix = (m: number, accuracy = 10, speed: number | null = 0) => ({ ...north(m), accuracy, speed });
@@ -90,30 +90,9 @@ describe('places and fog', () => {
   });
   it('needs the family to stand still, when speed is known', () =>
     expect([isStill(fix(0, 5, 1.5)), isStill(fix(0, 5, 1.6)), isStill(fix(0, 5, null))]).toEqual([true, false, true]));
-  it('clears 120 m around a point and no more', () => {
-    expect(isCleared([here], north(119))).toBe(true);
-    expect(isCleared([here], north(121))).toBe(false);
-  });
-  it('stores points 30 m apart, up to 3,000', () => {
-    expect(addFogPoint([here], north(29))).toHaveLength(1);
-    expect(addFogPoint([here], north(31))).toHaveLength(2);
-    expect(addFogPoint(Array(3000).fill(here), north(500))).toHaveLength(3000);
-    expect(clearAround([here], north(500))).toHaveLength(2);
-  });
-  it('measures the share of spots revealed', () =>
-    expect(percentRevealed([{ lat: spots[0].lat, lng: spots[0].lng }], [spots[0], spots[60]])).toBe(50));
   it('ticks faster as the spot gets closer', () =>
     expect([151, 150, 100, 60, 40].map((m) => [warmth(m), TICK_MS[warmth(m)]])).toEqual(
       [['far', null], ['cool', 8000], ['warm', 4000], ['hot', 2000], ['here', null]]));
-  it('holds back the hunted marker, then keeps it once shown', () => {
-    const pts = [{ lat: a.lat, lng: a.lng }];
-    expect(updateShown([], pts, [a], [a.id])).toEqual([]);
-    const shown = updateShown([], pts, [a], []);
-    expect(shown).toEqual([a.id]);
-    expect(updateShown(shown, pts, [a], [a.id])).toEqual([a.id]);
-    expect(huntedIds(a, [a, b, c])).not.toContain(a.id);
-    expect(huntedIds({ lat: a.lat + 100 / 111195, lng: a.lng }, [a])).toEqual([a.id]);
-  });
   it('gives distance in tens of steps', () => expect(steps(84)).toBe(120));
 });
 

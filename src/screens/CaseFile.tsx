@@ -2,7 +2,6 @@ import { Link } from 'react-router-dom';
 import { useGame } from '../state';
 import { play } from '../copy';
 import type { Travel } from '../game/types';
-import { isCleared } from '../game/geo';
 import { CaseSymbol, Icon } from '../components/art';
 import { ClueCard, Page } from '../components/ui';
 
@@ -29,9 +28,7 @@ export function CaseFile() {
               <p>{c.blurb}</p>
               {shut && <p className="py-3 text-center"><span className="stamp text-2xl!">{play.caseClosed}</span></p>}
               {got.map((s) => <ClueCard key={s.id} spot={s} order={c.order} />)}
-              {spots.filter((s) => !g.solved.has(s.id)).map((s) => isCleared(g.fog, s) && g.shown.includes(s.id)
-                ? <p key={s.id} className="rounded-xl border-2 border-dashed border-ink p-4">{s.riddle}</p>
-                : <p key={s.id} className="rounded-xl border-2 border-dashed border-sepia p-3 text-center text-3xl font-bold text-faded" aria-label={play.notFound}>{play.unknown}</p>)}
+              {spots.filter((s) => !g.solved.has(s.id)).map((s) => <p key={s.id} className="rounded-xl border-2 border-dashed border-ink p-4">{s.riddle}</p>)}
             </div>
           </details>);
       })}
