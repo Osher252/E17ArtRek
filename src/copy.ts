@@ -172,8 +172,8 @@ export const demoCopy = {
   bar: 'Demo', jump: 'Jump to 6pm', reset: 'Reset demo', links: 'Behind the scenes', phone: 'The game',
   sceneArtist: 'Artist form', sceneStudio: 'Studio', sceneDash: 'Dashboard', sceneDraw: 'Prize draw', sceneBig: 'Big screen',
   scenePrint: 'Printed case file', sceneNotebook: 'Printed notebook', sceneStickers: 'Window stickers',
-  note: 'Pretend families, sample artists, draft history. Nothing leaves this device.',
-  phoneNote: 'Demo: draft history, pretend families',
+  note: 'Pretend families, made-up art stories, draft history. Nothing leaves this device.',
+  phoneNote: 'Demo: draft history, made-up art stories',
 };
 
 export const artist = {

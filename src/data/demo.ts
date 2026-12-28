@@ -2,7 +2,7 @@ import type { Case, Family, Find, School, Spot, Travel } from '../game/types';
 import { seededRandom } from '../game/random';
 import { makeNickname, sha256 } from '../game/identity';
 import { addDays, lastCutoff, londonDay, londonTime } from '../game/time';
-import { scoreFind } from '../game/scoring';
+import { scoreFind, visibleSpots } from '../game/scoring';
 import { rumourFor } from '../game/rumour';
 
 /** The demo always opens on the same pretend Saturday morning, so it is identical every time. */
@@ -14,7 +14,8 @@ export const DEMO_LAST_SPOT = 'the-duelling-men-mural';
 const HEAD_START_CASE = 'case-04';
 
 /** About 60 fictional families and four days of finds, the last of them being the demo day itself. */
-export function demoWorld(schools: School[], cases: Case[], spots: Spot[]): { families: Family[]; finds: Find[] } {
+export function demoWorld(schools: School[], cases: Case[], all: Spot[]): { families: Family[]; finds: Find[] } {
+  const spots = visibleSpots(all, true);
   const rand = seededRandom('time-detectives-demo');
   const names = new Set<string>();
   const families: Family[] = [];
@@ -30,7 +31,7 @@ export function demoWorld(schools: School[], cases: Case[], spots: Spot[]): { fa
     }
   });
 
-  // 58 of 95 spots have been found by somebody. The rest stay secret, including the presenter's own targets.
+  // About three in five spots have been found by somebody. The rest stay secret, including the presenter's own targets.
   const found = Math.round(spots.length * 0.62);
   const popular = spots.filter((s) => s.id !== DEMO_LAST_SPOT && s.question !== 'Question to be set on a site visit')
     .map((s) => ({ s, k: rand() })).sort((a, b) => a.k - b.k).slice(0, found).map((x) => x.s);
@@ -73,7 +74,8 @@ export function demoWorld(schools: School[], cases: Case[], spots: Spot[]): { fa
 }
 
 /** Yesterday's finds for a newly joined demo player. */
-export function demoHeadStart(family: Family, spots: Spot[]): Find[] {
+export function demoHeadStart(family: Family, all: Spot[]): Find[] {
+  const spots = visibleSpots(all, true);
   const day = addDays(londonDay(new Date(DEMO_START)), -1);
   const out: Find[] = [];
   spots.filter((s) => s.caseId === HEAD_START_CASE && s.id !== DEMO_LAST_SPOT).forEach((spot, i) => {

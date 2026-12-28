@@ -62,7 +62,7 @@ function PhoneFlow() {
 
 function Presenter() {
   const { toSix, spots } = useGame();
-  const artistSpot = spots.find((s) => s.type === 'art' && s.caseId === 'case-06') ?? spots[0];
+  const artistSpot = spots.find((s) => s.id.startsWith('the-fruit-portraits')) ?? spots[0];
   const links: [string, string][] = [[`/artist/${artistSpot?.code}`, d.sceneArtist], ['/organiser/studio', d.sceneStudio], ['/organiser', d.sceneDash], ['/organiser/draw', d.sceneDraw], ['/big-screen', d.sceneBig], ['/case-file-print', d.scenePrint], ['/notebook-print', d.sceneNotebook], ['/stickers', d.sceneStickers]];
   return (
     <aside className="grid w-64 content-center gap-3">

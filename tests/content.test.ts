@@ -11,10 +11,19 @@ const sentences = (s: string) => s.split(/(?<=[.?!])\s+/);
 const history = SEED_SPOTS.filter((s) => s.type === 'history');
 
 describe('seed content', () => {
-  it('has 15 cases, 85 history spots and 10 samples, all unique', () => {
-    expect([SEED_CASES.length, history.length, SEED_SPOTS.length]).toEqual([15, 85, 95]);
-    expect(new Set(SEED_SPOTS.map((s) => s.id)).size).toBe(95);
-    expect(new Set(SEED_SPOTS.map((s) => s.code)).size).toBe(95);
+  it('has 15 cases, 85 history spots and 25 made-up art spots, all unique', () => {
+    expect([SEED_CASES.length, history.length, SEED_SPOTS.length]).toEqual([15, 85, 110]);
+    expect(new Set(SEED_SPOTS.map((s) => s.id)).size).toBe(110);
+    expect(new Set(SEED_SPOTS.map((s) => s.code)).size).toBe(110);
+  });
+  it('halves the Village history without deleting any of it', () => {
+    const village = history.filter((s) => ['case-01', 'case-02', 'case-03'].includes(s.caseId));
+    expect([village.length, village.filter((s) => s.active).length]).toEqual([18, 9]);
+    expect(history.filter((s) => !s.active)).toHaveLength(9);
+    expect(visibleSpots(SEED_SPOTS, true)).toHaveLength(101);
+  });
+  it('labels every invented artwork as made up', () => {
+    for (const s of SEED_SPOTS.filter((x) => x.type === 'art')) { expect(s.clueCard).toMatch(/^Made-up art: /); expect(s.speaker).toBe('A made-up artist'); }
   });
   it('keeps every clue card word for word', () => {
     const md = readFileSync('content/time-detectives-content.md', 'utf8');
@@ -42,14 +51,14 @@ describe('demo world', () => {
   it('is identical every time', () => expect(demoWorld(SEED_SCHOOLS, SEED_CASES, SEED_SPOTS)).toEqual(w));
   it('has 60 families and a town meter near 60%', () => {
     expect(w.families).toHaveLength(60);
-    const now = townPercent(SEED_SPOTS, w.finds, lastCutoff(new Date(DEMO_START)));
-    const later = townPercent(SEED_SPOTS, w.finds, new Date(DEMO_START + 8 * 3600e3));
+    const now = townPercent(visibleSpots(SEED_SPOTS, true), w.finds, lastCutoff(new Date(DEMO_START)));
+    const later = townPercent(visibleSpots(SEED_SPOTS, true), w.finds, new Date(DEMO_START + 8 * 3600e3));
     console.log({ finds: w.finds.length, now, later });
     expect(now).toBeGreaterThanOrEqual(55); expect(later).toBeLessThanOrEqual(65);
   });
   it('gives the player a case one spot short of closed', () => {
     const got = demoHeadStart(w.families[0], SEED_SPOTS).map((f) => f.spotId);
-    const left = SEED_SPOTS.filter((s) => s.caseId === 'case-04' && !got.includes(s.id)).map((s) => s.id);
+    const left = visibleSpots(SEED_SPOTS, true).filter((s) => s.caseId === 'case-04' && !got.includes(s.id)).map((s) => s.id);
     expect(left).toEqual([DEMO_LAST_SPOT]);
   });
 });

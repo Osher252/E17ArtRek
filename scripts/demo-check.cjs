@@ -48,7 +48,7 @@ const ok = (c, m) => { console.log(`${c ? 'PASS' : 'FAIL'}  ${m}`); if (!c) proc
   ok(await p.getByText('Nearest secret').isVisible(), 'joined, and Home shows the ring'); await shot(p, '04-home');
 
   await link('Map'); await p.waitForTimeout(500); await shot(p, '05-map');
-  ok(await p.locator('.pin').count() === 95 && await p.locator('.pin-solved').count() === 6, 'all 95 spots are on the map, six of them solved');
+  ok(await p.locator('.pin').count() === 101 && await p.locator('.pin-solved').count() === 6, 'all 101 spots are on the map, six of them solved');
   ok(await near() === 0, 'nothing is open from the station');
   await tapPin(51.5843, -0.0213); await p.getByText('steps away').waitFor(); await shot(p, '05b-far');
   ok(await p.getByRole('link', { name: 'Open the case' }).count() === 0, 'a spot far away shows its distance and cannot be opened');
@@ -103,7 +103,7 @@ const ok = (c, m) => { console.log(`${c ? 'PASS' : 'FAIL'}  ${m}`); if (!c) proc
   ok(true, 'preview played the recording, then the question');
   await click('Send to the organisers', a); await a.getByText('Thank you.').waitFor(); ok(true, 'artist form sent');
   // Studio
-  await a.goto(`${base}/organiser/studio`); await click('Waiting from artists', a); await click('Sample stall', a); await click('Load into the form', a);
+  await a.goto(`${base}/organiser/studio`); await click('Waiting from artists', a); await click('The fruit portraits', a); await click('Load into the form', a);
   await a.getByLabel('Answer checked on site').check(); await a.screenshot({ path: `${shots || '.'}/22-studio.png`, fullPage: true }); await click('Approve and switch on', a);
   await a.waitForFunction(() => Object.values(JSON.parse(localStorage['td:demo:db']).spots).some((s) => s.status === 'approved')); ok(true, 'approved in Studio');
   // The approved recording plays at the spot.
@@ -118,7 +118,7 @@ const ok = (c, m) => { console.log(`${c ? 'PASS' : 'FAIL'}  ${m}`); if (!c) proc
   // Organisers
   await a.goto(`${base}/organiser`); await a.waitForTimeout(400); await a.screenshot({ path: `${shots || '.'}/23-dashboard.png`, fullPage: true });
   await a.getByRole('button', { name: 'Show all' }).click();
-  ok(await a.getByTitle('Sample stall: the fruit portraits:').count() > 0, 'dashboard counts the visit');
+  ok(await a.getByTitle('The fruit portraits, Crumbs Bakery:').count() > 0, 'dashboard counts the visit');
   const [dl] = await Promise.all([a.waitForEvent('download'), click('Download CSV', a)]); ok(dl.suggestedFilename().endsWith('.csv'), 'CSV downloads');
   await a.goto(`${base}/organiser/draw`); await a.getByLabel('Prize').fill('a sample tote bag'); await click('Draw a winner', a); await a.getByText('The winner is').waitFor();
   // Make the player a winner so the claim check can be followed end to end.

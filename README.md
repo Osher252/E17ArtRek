@@ -75,7 +75,7 @@ It is a static site: build with `npm run build` and serve `dist/`. Every path mu
 - **The device clock is trusted.**
 - **No tracking with the phone locked.** A web app cannot do it. That is why pocket mode keeps a dim screen on, and why window stickers exist.
 - **History is unverified draft. No answer has been checked on site.** Many positions are estimates (Studio shows which).
-- **The ten art spots are fictional**, at made-up positions.
+- **The 25 art spots are half real.** The venues are real public places from the official 2026 trail map (no private homes or schools), placed with OpenStreetMap. Every story, artwork and answer is invented, no real artist is named or quoted, and no venue has agreed to anything. Replace them before a public launch.
 - **The map comes from OpenStreetMap's servers,** which can tell roughly which area a phone is viewing. The app never sends a position itself. Their free tiles suit a mock-up; use a paid tile host for a launch.
 - **Voices vary by phone.** A few browsers send text to their maker to be spoken; the app prefers a voice stored on the phone.
 - **Recordings:** Chrome and Firefox may record WebM, which older iPhones cannot play. The app then reads the written line instead.
@@ -85,6 +85,7 @@ It is a static site: build with `npm run build` and serve `dist/`. Every path mu
 
 ## Decisions the brief did not cover
 
+- **Village history halved.** Nine of 18 spots in cases 1 to 3 are switched off, not deleted. Tick *In the game* in Studio to bring one back; the list is `RESTED` in `src/data/writing.ts`.
 - **No fog (changed after the brief).** The brief hid the map under fog and found spots by ear. Now every spot shows from the start and unlocks within 40 m, or by its window sticker. A spot's name stays hidden until it is solved; its riddle and distance do not. Ticks remain, as the cue for pocket mode. The big screen shows every spot, with solved ones in green.
 - **Demo time** is a pretend Saturday, 5 June 2027, from 10:00. It is not a real trail date.
 - **The demo head start:** the player joins with six spots of case 4 already solved "yesterday", so one find closes a case.

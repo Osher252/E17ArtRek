@@ -1,5 +1,5 @@
 import historyRaw from './history.json';
-import { BLURBS, SAMPLES, WRITING } from './writing';
+import { BLURBS, RESTED, SAMPLES, WRITING } from './writing';
 import type { Case, School, Spot } from '../game/types';
 import { hash32 } from '../game/random';
 
@@ -40,7 +40,7 @@ function historySpots(): Spot[] {
       answers: answers ?? [PLACEHOLDER_ANSWER, PLACEHOLDER_ANSWER, PLACEHOLDER_ANSWER],
       correctIndex: correct ?? 0, clueCard: row.fact, riddle,
       status: question === null ? 'placeholder' : 'draft', answerVerified: false,
-      stepFree: false, active: true,
+      stepFree: false, active: !RESTED.includes(name),
       coordConfidence: row.co as Spot['coordConfidence'], lookFor: row.lookFor, reviewNote: row.note, sources: row.sources,
     };
   }));
@@ -48,13 +48,14 @@ function historySpots(): Spot[] {
 
 function sampleSpots(): Spot[] {
   return SAMPLES.map((s): Spot => {
-    const id = slug(s.name);
+    const name = `${s.title}, ${s.venue}`;
+    const id = slug(name);
     return {
-      id, code: stickerCode(id), caseId: caseId(s.caseOrder), type: 'art', name: s.name, lat: s.lat, lng: s.lng,
-      voiceText: s.voice, voiceClipUrl: null, speaker: 'Sample artist', question: s.question, answers: s.answers,
+      id, code: stickerCode(id), caseId: caseId(s.caseOrder), type: 'art', name, lat: s.lat, lng: s.lng,
+      voiceText: s.voice, voiceClipUrl: null, speaker: 'A made-up artist', question: s.question, answers: s.answers,
       correctIndex: s.correct, clueCard: s.clue, riddle: s.riddle, status: 'placeholder', answerVerified: false,
-      stepFree: false, active: true, coordConfidence: 'L', lookFor: 'Fictional sample',
-      reviewNote: 'Fictional sample at a made-up position. Replace with a real venue and artist.', sources: [],
+      stepFree: false, active: true, coordConfidence: 'M', lookFor: 'Made-up artwork: there is nothing to find here yet',
+      reviewNote: `${s.venue} was a venue on the 2026 trail map. The artwork, story and answer are invented. Ask the venue and a real artist before using this.`, sources: [],
     };
   });
 }
