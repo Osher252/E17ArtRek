@@ -53,7 +53,9 @@ If only a handful of spots are live, the town meter reaches 100% quickly and the
    insert into public.organisers select id from auth.users where email = 'the-organiser@example.org';
    ```
 4. Turn off new sign-ups in the Authentication settings as well.
-5. Copy `.env.example` to `.env.local`, fill in the project URL and the anon (public) key, and rebuild. Never use the service key.
+5. Put the project URL and the publishable (public) key in `.env.production`, which the live build reads. Never use the secret or service key.
+
+The live site already has steps 1 and 5 done. `npm run dev` stays on this device only; to try it against Supabase, copy `.env.example` to `.env.local` and fill it in.
 
 Demo mode ignores the keys and never writes to Supabase.
 

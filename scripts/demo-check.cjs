@@ -132,7 +132,7 @@ const ok = (c, m) => { console.log(`${c ? 'PASS' : 'FAIL'}  ${m}`); if (!c) proc
   await a.goto(`${base}/s/ZZZZZZ`); await click('Tap to wake', a); ok(await a.getByText("This sticker isn't in the game yet.").isVisible(), 'unknown sticker is handled');
 
   // Phones only, and real mode with nothing approved
-  const c2 = await b.newContext({ viewport: { width: 1280, height: 900 } }); const d = await c2.newPage(); watch(d); await d.goto(base); ok(await d.getByText('Time Detectives lives on your phone').isVisible(), 'desktop is turned away outside demo mode'); await shot(d, '30-gate');
+  const c2 = await b.newContext({ viewport: { width: 1280, height: 900 } }); const d = await c2.newPage(); watch(d); await d.goto(base); await d.getByText('Time Detectives lives on your phone').waitFor({ timeout: 9000 }).catch(() => {}); ok(await d.getByText('Time Detectives lives on your phone').isVisible(), 'desktop is turned away outside demo mode'); await shot(d, '30-gate');
   ok(problems.length === 0, `no script errors ${problems.slice(0, 5).join(' | ')}`);
   await b.close();
 })().catch((e) => { console.error('FAIL ', e.message); process.exit(1); });
